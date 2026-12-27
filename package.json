@@ -1,0 +1,33 @@
+{
+  "name": "csp-header-auditor-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI for parsing and auditing HTTP Content-Security-Policy (CSP) and security response headers offline with hardened baseline output.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "csp-header-auditor-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "csp",
+    "content-security-policy",
+    "http-headers",
+    "security-audit",
+    "appsec",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/csp-header-auditor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/csp-header-auditor-cli.git"
+  },
+  "dependencies": {}
+}
